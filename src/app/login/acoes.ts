@@ -22,7 +22,7 @@ export async function entrar(formData: FormData) {
     redirect("/login?erro=1");
   }
 
-  await gravarSessao();
+  await gravarSessao(formData.get("manter") === "on");
   redirect("/");
 }
 

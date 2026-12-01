@@ -76,6 +76,11 @@ export default async function LoginPage({
               className="mt-1.5 w-full rounded-xl border border-line bg-white px-3.5 py-2.5 outline-none"
             />
 
+            <label className="mt-4 flex cursor-pointer items-center gap-2.5 text-sm text-muted" htmlFor="manter">
+              <input id="manter" name="manter" type="checkbox" className="size-4 accent-brand" />
+              Manter conectado por 30 dias
+            </label>
+
             <button type="submit" className="mt-6 w-full bg-brand px-4 py-2.5 font-semibold text-white hover:bg-brand-strong">
               Entrar
             </button>
