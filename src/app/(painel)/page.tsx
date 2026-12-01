@@ -11,8 +11,7 @@ export const metadata = { title: "Visão geral" };
 
 function Cartao({ titulo, valor, detalhe }: { titulo: string; valor: string; detalhe: string }) {
   return (
-    <article className="relative overflow-hidden rounded-2xl border border-line bg-card p-5">
-      <div className="pointer-events-none absolute -right-8 -top-8 size-24 rounded-full bg-brand/10" />
+    <article className="rounded-2xl border border-line bg-card p-5">
       <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">{titulo}</p>
       <p className="mt-3 text-[1.65rem] font-semibold tracking-tight tabular-nums">{valor}</p>
       <p className="mt-2 text-xs text-muted">{detalhe}</p>

@@ -12,8 +12,8 @@ const jakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "Painel interno",
-    template: "%s · Painel interno",
+    default: "Painel interno · Nomos",
+    template: "%s · Painel interno · Nomos",
   },
   description: "Operação interna do Nomos: escritórios, usuários, processos e convites.",
 };

@@ -15,8 +15,6 @@ export default async function LoginPage({
   return (
     <main className="grid min-h-screen lg:grid-cols-[1.05fr_0.95fr]">
       <section className="superficie relative hidden overflow-hidden text-white lg:flex lg:flex-col lg:justify-between lg:p-12 xl:p-16">
-        <div className="pointer-events-none absolute -left-24 -top-28 size-80 rounded-full bg-white/10" />
-        <div className="pointer-events-none absolute -bottom-36 -right-16 size-[28rem] rounded-full bg-black/10" />
         <div className="relative flex items-center gap-3">
           <Marca clara className="size-12" />
           <div>
