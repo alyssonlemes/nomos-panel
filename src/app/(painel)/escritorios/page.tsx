@@ -20,6 +20,12 @@ export default async function EscritoriosPage() {
           titulo="Escritórios"
           texto="Organizações criadas no Nomos. Cada uma isola clientes, processos e equipe."
         />
+        <Link
+          href="/escritorios/novo"
+          className="mt-5 inline-flex rounded-xl bg-brand px-4 py-2 text-sm font-medium text-white hover:bg-brand-strong"
+        >
+          Novo escritório
+        </Link>
         <Tabela
           colunas={["Escritório", "Documento", "Responsável", "Plano", "Mensalidade", "Usuários", "Clientes", "Processos", "Desde"]}
           vazio="Nenhum escritório cadastrado."

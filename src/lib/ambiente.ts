@@ -11,5 +11,6 @@ export function ambiente() {
     panelPassword: exigir("PANEL_PASSWORD"),
     panelSecret: exigir("PANEL_SECRET"),
     appUrl: (process.env.APP_URL?.trim() || "http://localhost:3000").replace(/\/$/, ""),
+    apiUrl: (process.env.API_URL?.trim() || "http://localhost:8000").replace(/\/$/, ""),
   };
 }
