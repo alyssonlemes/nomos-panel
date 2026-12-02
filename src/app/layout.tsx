@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
+import localFont from "next/font/local";
 
 import "./globals.css";
 
-const jakarta = Plus_Jakarta_Sans({
+// Plus Jakarta Sans (OFL-1.1) servida pelo próprio painel: o build não baixa nada do Google Fonts.
+const jakarta = localFont({
+  src: "./fontes/plus-jakarta-sans-latin.woff2",
   variable: "--font-nomos-sans",
-  subsets: ["latin"],
+  weight: "200 800",
   display: "swap",
-  weight: ["400", "500", "600", "700"],
+  fallback: ["ui-sans-serif", "system-ui", "sans-serif"],
 });
 
 export const metadata: Metadata = {
