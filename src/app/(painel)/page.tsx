@@ -31,7 +31,7 @@ export default async function VisaoGeralPage() {
         <Cabecalho
           grupo="Operação"
           titulo="Visão geral"
-          texto="Escritórios cadastrados no Nomos, com usuários, clientes e processos. A abertura de conta continua no sistema do escritório."
+          texto="Escritórios cadastrados no Nomos, com usuários, clientes e processos. Novos escritórios são abertos em Escritórios, com o usuário dono."
         />
 
         <section className="mt-6 grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
