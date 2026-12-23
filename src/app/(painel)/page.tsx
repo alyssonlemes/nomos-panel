@@ -1,9 +1,11 @@
 import Link from "next/link";
 
+import { AvisoJurimai } from "@/components/aviso-jurimai";
 import { ErroBanco } from "@/components/erro-banco";
 import { Cabecalho, SeloAtivo, SeloMensalidade } from "@/components/listagem";
 import { dataCurta, documento } from "@/lib/formato";
 import { listarEscritorios } from "@/lib/escritorios";
+import { contaJurimai } from "@/lib/jurimai";
 import { situacaoMensalidade } from "@/lib/mensalidade";
 import { resumoGeral } from "@/lib/resumo";
 
@@ -21,7 +23,7 @@ function Cartao({ titulo, valor, detalhe }: { titulo: string; valor: string; det
 
 export default async function VisaoGeralPage() {
   try {
-    const [resumo, escritorios] = await Promise.all([resumoGeral(), listarEscritorios()]);
+    const [resumo, escritorios, jurimai] = await Promise.all([resumoGeral(), listarEscritorios(), contaJurimai()]);
     const atrasadas = escritorios.filter(
       (linha) => situacaoMensalidade(linha.mensalidade_centavos, linha.mensalidade_dia, linha.pago_em) === "atrasada",
     ).length;
@@ -33,6 +35,8 @@ export default async function VisaoGeralPage() {
           titulo="Visão geral"
           texto="Escritórios cadastrados no Nomos, com usuários, clientes e processos. Novos escritórios são abertos em Escritórios, com o usuário dono."
         />
+
+        <AvisoJurimai conta={jurimai} />
 
         <section className="mt-6 grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
           <Cartao
